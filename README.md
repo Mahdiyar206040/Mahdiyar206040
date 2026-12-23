@@ -83,6 +83,7 @@ A Minecraft server and its companion website, built to support the server commun
 
 - GitHub: [@Mahdiyar206040](https://github.com/Mahdiyar206040)
 - Telegram: [@DevMahdiyar](https://t.me/DevMahdiyar)
+- Email: [mahdiyar.salehi2010@gmail.com](mailto:mahdiyar.salehi2010@gmail.com)
 
 ---
 
