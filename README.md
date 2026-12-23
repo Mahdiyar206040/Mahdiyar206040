@@ -43,7 +43,7 @@ A Minecraft server and its companion website, built to support the server commun
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
+<img src="https://devicons.io/devicons/icons/csharp.svg" alt="C# logo" height="28" /> <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge" alt="C#" />
 ![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
 
 **Web Technologies (Markup & Styling)**
