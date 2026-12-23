@@ -9,6 +9,10 @@ I build software, web applications, backend systems, and interactive gaming proj
 
 ## 🎮 TGS — Game Studio
 
+<div align="center">
+  <img src="tgs-logo.jpg" alt="TGS Game Studio logo" width="180" />
+</div>
+
 TGS is my game development studio, focused on creating interactive gaming experiences and exploring new ideas in game development.
 
 **TGS | بازی‌سازی و خلق تجربه‌های تعاملی**
