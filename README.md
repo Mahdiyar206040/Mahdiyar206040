@@ -36,13 +36,6 @@ A Minecraft server and its companion website, built to support the server commun
 - Account management and staff dashboard
 - [View Repository](https://github.com/Mahdiyar206040/Miladcraft-website)
 
-### 🌐 Tosee Website
-A Persian RTL website project.
-
-- HTML · CSS · JavaScript
-- Responsive web design
-- [View Repository](https://github.com/Mahdiyar206040/Tosee-website)
-
 ---
 
 ## 🛠️ Technologies & Tools
