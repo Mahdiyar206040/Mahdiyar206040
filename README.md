@@ -3,7 +3,6 @@
 
 I build software, web applications, backend systems, and interactive gaming projects.
 
-من روی توسعه نرم‌افزار، برنامه‌های تحت وب، سیستم‌های بک‌اند و پروژه‌های بازی‌سازی کار می‌کنم.
 
 ---
 
@@ -15,11 +14,11 @@ I build software, web applications, backend systems, and interactive gaming proj
 
 TGS is my game development studio, focused on creating interactive gaming experiences and exploring new ideas in game development.
 
-**TGS | بازی‌سازی و خلق تجربه‌های تعاملی**
+**TGS | Game Development & Interactive Experiences**
 
 ---
 
-## 🚀 Featured Projects | پروژه‌های منتخب
+## 🚀 Featured Projects
 
 ### ⚔️ Burnt Kingdoms: WWII
 A persistent multiplayer grand-strategy game built around a Telegram Mini App.
@@ -70,14 +69,13 @@ A Minecraft server and its companion website, built to support the server commun
 
 ---
 
-## 📌 About Me | درباره من
+## 📌 About Me
 
 - Software development and problem solving
 - Backend and web application development
 - Game development with Unity, C# and Lua
 - Building and maintaining real-world projects
 
-علاقه‌مند به توسعه نرم‌افزار، حل مسئله، طراحی سیستم‌های بک‌اند و ساخت بازی با Unity هستم.
 
 ---
 
@@ -92,6 +90,6 @@ A Minecraft server and its companion website, built to support the server commun
 
 **Building ideas into reality.**
 
-**تبدیل ایده‌ها به پروژه‌های واقعی.**
+
 
 </div>
