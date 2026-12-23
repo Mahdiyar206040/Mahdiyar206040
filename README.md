@@ -30,7 +30,7 @@ A persistent multiplayer grand-strategy game built around a Telegram Mini App.
 - [View Repository](https://github.com/Mahdiyar206040/bk_ww2)
 
 ### 🟩 MILAD CRAFT
-A website and management platform for a Minecraft server.
+A Minecraft server and its companion website, built to support the server community and its online features.
 
 - Python · Flask · SQLite
 - Account management and staff dashboard
